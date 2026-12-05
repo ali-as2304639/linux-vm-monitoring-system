@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-04-10T14:54:53Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 0,
+    "mem_pct": 24.5,
+    "disk_pct": 51,
+    "load_avg": "0.08",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd-oomd",
+      "init"
+    ]
+  },
+  {
+    "id": 1,
+    "timestamp": "2026-04-10T13:27:59Z",
+    "hostname": "alpha-vm",
+    "cpu_pct": 1.5,
+    "mem_pct": 22.5,
+    "disk_pct": 51,
+    "load_avg": "0.04",
+    "top_procs": [
+      "gnome-shell",
+      "init",
+      "redis-server",
+      "vmtoolsd",
+      "[rcu_sched]"
+    ]
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-04-10T14:26:06Z",
+    "hostname": "alpha-vm",
+    "cpu_pct": 1.5,
+    "mem_pct": 22.1,
+    "disk_pct": 51,
+    "load_avg": "0.00",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "redis-server",
+      "init",
+      "[rcu_sched]"
+    ]
+  },
+  {
+    "id": 1,
+    "timestamp": "2026-04-10T14:54:53Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 0,
+    "mem_pct": 24.5,
+    "disk_pct": 51,
+    "load_avg": "0.08",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd-oomd",
+      "init"
+    ]
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-04-10T14:55:23Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 0,
+    "mem_pct": 24.6,
+    "disk_pct": 51,
+    "load_avg": "0.12",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd-oomd",
+      "init"
+    ]
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-04-10T14:56:24Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 0,
+    "mem_pct": 24.6,
+    "disk_pct": 51,
+    "load_avg": "0.04",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd-oomd",
+      "init"
+    ]
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-04-10T14:57:24Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 0,
+    "mem_pct": 26.8,
+    "disk_pct": 51,
+    "load_avg": "0.09",
+    "top_procs": [
+      "apt",
+      "http",
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd"
+    ]
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-04-10T14:58:24Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 2.9,
+    "mem_pct": 27,
+    "disk_pct": 51,
+    "load_avg": "0.03",
+    "top_procs": [
+      "apt",
+      "http",
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd"
+    ]
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-04-10T14:59:25Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 6.2,
+    "mem_pct": 26.4,
+    "disk_pct": 52,
+    "load_avg": "0.38",
+    "top_procs": [
+      "apt",
+      "systemd-oomd",
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd"
+    ]
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-04-10T15:00:25Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 3,
+    "mem_pct": 24.4,
+    "disk_pct": 51,
+    "load_avg": "0.28",
+    "top_procs": [
+      "systemd-oomd",
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd"
+    ]
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-04-10T15:01:26Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 0,
+    "mem_pct": 24.4,
+    "disk_pct": 51,
+    "load_avg": "0.10",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd-oomd",
+      "systemd"
+    ]
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-04-10T15:02:26Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 3,
+    "mem_pct": 24.4,
+    "disk_pct": 51,
+    "load_avg": "0.04",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd-oomd",
+      "systemd"
+    ]
+  },
+  {
+    "id": 13,
+    "timestamp": "2026-04-10T15:03:27Z",
+    "hostname": "beta-vm",
+    "cpu_pct": 0,
+    "mem_pct": 24.4,
+    "disk_pct": 51,
+    "load_avg": "0.01",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "vmtoolsd",
+      "systemd-oomd",
+      "systemd"
+    ]
+  }
+]

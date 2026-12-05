@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-04-10T13:27:59Z",
+    "hostname": "alpha-vm",
+    "cpu_pct": 1.5,
+    "mem_pct": 22.5,
+    "disk_pct": 51,
+    "load_avg": "0.04",
+    "top_procs": [
+      "gnome-shell",
+      "init",
+      "redis-server",
+      "vmtoolsd",
+      "[rcu_sched]"
+    ]
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-04-10T14:26:06Z",
+    "hostname": "alpha-vm",
+    "cpu_pct": 1.5,
+    "mem_pct": 22.1,
+    "disk_pct": 51,
+    "load_avg": "0.00",
+    "top_procs": [
+      "gnome-shell",
+      "vmtoolsd",
+      "redis-server",
+      "init",
+      "[rcu_sched]"
+    ]
+  }
+]
